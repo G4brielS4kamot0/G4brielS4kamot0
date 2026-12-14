@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Gabriel Sakamoto — Founder of Arca Technology" width="100%" />
+  <img src="banner.png" alt="Gabriel Sakamoto — Founder of Arca Technology" width="100%" />
 </p>
 <p align="center">
   <a href="https://arca.tec.br/"><img alt="Arca Technology" src="https://img.shields.io/badge/ARCA_TECHNOLOGY-033169?style=for-the-badge&amp;logoColor=white" /></a>
